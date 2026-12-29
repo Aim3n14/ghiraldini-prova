@@ -1,0 +1,720 @@
+[
+ {
+  "name": "Pagina principale",
+  "slug": "sito",
+  "content": {
+   "_uid": "154c7bdf-637b-54ee-8e3a-8e7ecdd775ca",
+   "component": "sito",
+   "casa": [
+    {
+     "_uid": "7e6c97da-8226-5824-833b-0d57780e45f1",
+     "component": "casa",
+     "inizio": [
+      {
+       "_uid": "d08a99f4-0240-5728-866d-cf708167bf08",
+       "component": "casa_inizio",
+       "titolo": "Dalle fondamenta al tetto",
+       "testo": "Impermeabilizziamo edifici nuovi e da ristrutturare per imprese edili, progettisti e privati, nelle province di Mantova, Brescia e Verona.",
+       "nota": "Sopralluogo e preventivo gratuiti"
+      }
+     ],
+     "dove": [
+      {
+       "_uid": "cfa4bd86-28cc-5862-ba98-8f76acf84dcb",
+       "component": "casa_dove",
+       "titolo": "Dove interveniamo",
+       "testo": "Ogni parte dell’edificio richiede un sistema specifico. In blu la linea dell’impermeabilizzazione."
+      }
+     ],
+     "problema": [
+      {
+       "_uid": "a2aa8d97-0c3e-5cd1-ad95-c31a83df997d",
+       "component": "casa_problema",
+       "titolo": "Quando la protezione manca",
+       "testo": "Le infiltrazioni possono compromettere le strutture, l’isolamento e le finiture dell’edificio."
+      }
+     ],
+     "bitume": [
+      {
+       "_uid": "76a2f2e4-8c8d-589e-bd59-b67aa2c420ee",
+       "component": "casa_bitume",
+       "titolo": "Coperture in bitume",
+       "testo": "Un sistema a più strati per capannoni e coperture piane, nuove o da rifare.",
+       "fasi": [
+        {
+         "_uid": "eaff4cf2-d65b-552b-bbc2-7308713ac224",
+         "component": "casa_bitume_fasi",
+         "nome": "Solaio",
+         "testo": "Puliamo e prepariamo la struttura, perché gli strati successivi aderiscano correttamente."
+        },
+        {
+         "_uid": "6395e9d5-556f-50ec-b99d-da3e5f9d592b",
+         "component": "casa_bitume_fasi",
+         "nome": "Barriera al vapore",
+         "testo": "Limita il passaggio del vapore dagli ambienti interni verso l’isolante."
+        },
+        {
+         "_uid": "e476eb38-6e3e-5d7e-90a8-95020f053876",
+         "component": "casa_bitume_fasi",
+         "nome": "Isolante",
+         "testo": "Pannelli accostati e fissati meccanicamente, che limitano le dispersioni e attenuano i rumori."
+        },
+        {
+         "_uid": "76c6fd95-2901-50b9-9a2c-5426daa7c0f6",
+         "component": "casa_bitume_fasi",
+         "nome": "Prima membrana",
+         "testo": "Saldiamo a caldo i teli di bitume lungo le sovrapposizioni."
+        },
+        {
+         "_uid": "14444dda-37e8-57ad-bec8-d8c3d0460ff8",
+         "component": "casa_bitume_fasi",
+         "nome": "Membrana a vista",
+         "testo": "Strato di finitura con scaglie minerali e giunti sfalsati, esposto agli agenti atmosferici."
+        }
+       ],
+       "vantaggio": "Se ben posata, può superare i 20 anni.",
+       "uso": "Per capannoni, coperture piane o poco inclinate e mansarde.",
+       "etichetta": "Coperture piane e capannoni",
+       "materiale": "Membrana in bitume"
+      }
+     ],
+     "sintetico": [
+      {
+       "_uid": "b914ccfb-343b-5626-ad12-90b5369d4632",
+       "component": "casa_sintetico",
+       "titolo": "Coperture sintetiche",
+       "testo": "Un manto elastico e continuo, adatto anche a forme curve, che segue i movimenti della struttura.",
+       "fasi": [
+        {
+         "_uid": "87d6499f-0892-5538-8a48-7da19d0e451d",
+         "component": "casa_sintetico_fasi",
+         "nome": "Fondo",
+         "testo": "Rimuoviamo ciò che può danneggiare il manto e regolarizziamo il piano di posa."
+        },
+        {
+         "_uid": "601b9e9b-e18d-5f1c-add7-03cdc965ab4c",
+         "component": "casa_sintetico_fasi",
+         "nome": "Teli",
+         "testo": "Stendiamo i teli affiancati e uniamo i giunti, fino a ottenere una superficie continua."
+        },
+        {
+         "_uid": "7a914595-d77d-5072-8f31-aa1ae3c75a8e",
+         "component": "casa_sintetico_fasi",
+         "nome": "Bordi",
+         "testo": "Il manto risale lungo i parapetti e si raccorda agli scarichi, i punti più delicati."
+        }
+       ],
+       "vantaggio": "Può superare i 25 anni, con poca manutenzione.",
+       "uso": "Per coperture piane, inclinate o curve.",
+       "etichetta": "Coperture inclinate o curve",
+       "materiale": "Membrana sintetica"
+      }
+     ],
+     "terrazze": [
+      {
+       "_uid": "bc0a57f3-afe4-5636-9750-ccd7d391cbb1",
+       "component": "casa_terrazze",
+       "titolo": "Terrazze",
+       "testo": "Una malta cementizia elastica sotto la pavimentazione protegge i locali sottostanti.",
+       "fasi": [
+        {
+         "_uid": "58f3576f-cabc-590d-8eb9-4d73118846a6",
+         "component": "casa_terrazze_fasi",
+         "nome": "Superficie",
+         "testo": "Puliamo il supporto, ripariamo le fessure e correggiamo gli eventuali difetti di pendenza."
+        },
+        {
+         "_uid": "47a2b466-d2dd-5d8b-9f1c-7fb53212048d",
+         "component": "casa_terrazze_fasi",
+         "nome": "Prima mano e rete",
+         "testo": "Stendiamo la malta e la rinforziamo con una rete in fibra di vetro nei punti più sollecitati."
+        },
+        {
+         "_uid": "d36ae48e-0ff0-5007-9031-82d29636a6ed",
+         "component": "casa_terrazze_fasi",
+         "nome": "Seconda mano",
+         "testo": "Copre la rete e crea uno strato continuo, che asseconda i piccoli movimenti senza fessurarsi."
+        },
+        {
+         "_uid": "cbaade09-c87c-5a96-950d-7966d049b64b",
+         "component": "casa_terrazze_fasi",
+         "nome": "Pavimentazione",
+         "testo": "Rispettati i tempi di maturazione della malta, la terrazza è pronta per la posa del pavimento."
+        }
+       ],
+       "vantaggio": "Protegge i locali sottostanti.",
+       "uso": "Per terrazze nuove e vecchie coperture da rifare.",
+       "etichetta": "Terrazze",
+       "materiale": "Malta cementizia"
+      }
+     ],
+     "fondazioni": [
+      {
+       "_uid": "a8e55240-a7ca-5e26-8362-32e0d3bc4b34",
+       "component": "casa_fondazioni",
+       "titolo": "Fondazioni e interrati",
+       "testo": "Una membrana bentonitica protegge le strutture interrate dall’acqua.",
+       "fasi": [
+        {
+         "_uid": "3ae4ca55-46d4-5657-bdcb-a8f41e495c62",
+         "component": "casa_fondazioni_fasi",
+         "nome": "Preparazione",
+         "testo": "Prepariamo il piano di posa e il calcestruzzo."
+        },
+        {
+         "_uid": "6872f7d5-cee7-5475-911b-cb49722ed43f",
+         "component": "casa_fondazioni_fasi",
+         "nome": "Membrana",
+         "testo": "La posiamo a contatto con le strutture interrate. Contiene bentonite, un’argilla naturale."
+        },
+        {
+         "_uid": "c9227600-9fab-5439-a164-d0526510baff",
+         "component": "casa_fondazioni_fasi",
+         "nome": "Sigillatura",
+         "testo": "A contatto con l’acqua la bentonite si espande e forma una barriera impermeabile."
+        }
+       ],
+       "vantaggio": "Protegge i locali interrati dalle infiltrazioni.",
+       "uso": "Per fondazioni, garage, cantine e muri controterra.",
+       "etichetta": "Fondazioni e interrati",
+       "materiale": "Membrana bentonitica",
+       "marchio_testo": "Abilitati all’utilizzo di materiali e tecniche di posa",
+       "marchio_nome": "Volteco",
+       "marchio_logo": {
+        "@file": "partner/volteco.png"
+       }
+      }
+     ],
+     "risultato": [
+      {
+       "_uid": "5278f7b1-6006-550a-adb5-d7123fce0f65",
+       "component": "casa_risultato",
+       "titolo": "Un edificio protetto",
+       "testo": "Trascina il cursore per confrontare l’edificio prima e dopo l’intervento."
+      }
+     ]
+    }
+   ],
+   "sistemi": [
+    {
+     "_uid": "aef6cc5c-0504-555f-be78-a09b78c4fa1d",
+     "component": "sistemi",
+     "apertura": [
+      {
+       "_uid": "ad3a81f8-6706-5ec5-8719-304c673a4715",
+       "component": "sistemi_apertura",
+       "titolo": "Un sistema per ogni\nparte dell’edificio",
+       "testo": "Coperture, terrazze e fondazioni hanno esigenze diverse. Scegliamo il materiale in base alla struttura, alla destinazione d’uso e alla fase del cantiere.",
+       "foto": {
+        "@file": "foto/edificio.webp"
+       },
+       "descrizione": "Un edificio in calcestruzzo con copertura piana, al tramonto"
+      }
+     ],
+     "titolo": "I nostri sistemi",
+     "sistemi": [
+      {
+       "_uid": "c041a956-744c-5a98-84eb-08fdfe3bbba1",
+       "component": "sistemi_sistemi",
+       "nome": "Coperture in bitume",
+       "testo": "Per capannoni e coperture piane, nuove o da rifare. Un sistema a più strati che comprende l’isolamento termico.",
+       "foto": {
+        "@file": "foto/bitume.webp",
+        "focus": "1400x672:1401x673"
+       },
+       "descrizione": "Primo piano della scaglia minerale di una copertura in bitume",
+       "fasi": "bitume"
+      },
+      {
+       "_uid": "e1aeba7d-a2f0-52cb-8d43-c247bd74299e",
+       "component": "sistemi_sistemi",
+       "nome": "Coperture sintetiche",
+       "testo": "Per coperture piane, inclinate o curve. Un manto elastico e continuo che segue i movimenti della struttura.",
+       "foto": {
+        "@file": "foto/sintetico.webp",
+        "focus": "1200x1200:1201x1201"
+       },
+       "descrizione": "Una copertura curva rivestita con un manto chiaro continuo",
+       "fasi": "sintetico"
+      },
+      {
+       "_uid": "f4b5dc02-40e4-5c9c-bf4f-a2bc8490fa22",
+       "component": "sistemi_sistemi",
+       "nome": "Terrazze",
+       "testo": "Per terrazze nuove o da ristrutturare. Una malta cementizia elastica sotto la pavimentazione protegge i locali sottostanti.",
+       "foto": {
+        "@file": "foto/terrazza.webp",
+        "focus": "1500x1600:1501x1601"
+       },
+       "descrizione": "Una terrazza pavimentata con parapetto in vetro",
+       "fasi": "terrazze"
+      },
+      {
+       "_uid": "229f39cd-9d66-5e28-948c-e29f330bf467",
+       "component": "sistemi_sistemi",
+       "nome": "Fondazioni e interrati",
+       "testo": "Per garage, cantine e muri controterra. Una membrana bentonitica protegge le strutture a contatto con il terreno.",
+       "foto": {
+        "@file": "foto/fondazione.webp",
+        "focus": "1200x1026:1201x1027"
+       },
+       "descrizione": "Lo scavo di una fondazione in costruzione",
+       "fasi": "fondazioni"
+      }
+     ]
+    }
+   ],
+   "metodo": [
+    {
+     "_uid": "ccb3037d-5d09-51e4-bb09-5f81ada7a696",
+     "component": "metodo",
+     "titolo": "Come lavoriamo",
+     "passi": [
+      {
+       "_uid": "c914a879-5180-5aab-be78-a9fff6a9595f",
+       "component": "metodo_passi",
+       "nome": "Sopralluogo",
+       "testo": "Valutiamo l’edificio o il progetto insieme al committente, all’impresa o al progettista. È gratuito e senza impegno.",
+       "foto": {
+        "@file": "foto/sopralluogo.webp",
+        "focus": "616x1169:617x1170"
+       }
+      },
+      {
+       "_uid": "f5ac1448-3d01-54bd-bdd2-6e4248f89889",
+       "component": "metodo_passi",
+       "nome": "Analisi",
+       "testo": "Esaminiamo struttura, pendenze e scarichi e valutiamo ponti termici e infiltrazioni.",
+       "foto": {
+        "@file": "foto/causa.webp",
+        "focus": "1120x980:1121x981"
+       }
+      },
+      {
+       "_uid": "6a31e3c3-bb87-5947-ad2a-0b46e4c1a55a",
+       "component": "metodo_passi",
+       "nome": "Proposta",
+       "testo": "Indichiamo il sistema più adatto e presentiamo il preventivo.",
+       "foto": {
+        "@file": "foto/campioni.webp",
+        "focus": "1260x933:1261x934"
+       }
+      },
+      {
+       "_uid": "1bf0a1a8-68f9-53e0-9278-0fb15fec728e",
+       "component": "metodo_passi",
+       "nome": "Posa e finitura",
+       "testo": "Eseguiamo ogni fase con personale specializzato, nel rispetto dei tempi concordati con l’impresa e la direzione lavori.",
+       "foto": {
+        "@file": "foto/posa.webp",
+        "focus": "1366x1120:1367x1121"
+       }
+      }
+     ]
+    }
+   ],
+   "storia": [
+    {
+     "_uid": "7b2a457f-d96c-51fd-8ac6-e91eba81ac5f",
+     "component": "storia",
+     "titolo": "Un’impresa di famiglia dal 1960",
+     "ieri": [
+      {
+       "_uid": "7d8e7c23-9b2d-5fb6-8422-33063e04b686",
+       "component": "storia_ieri",
+       "testo": "Fortunato Ghiraldini ha fondato l’impresa dopo anni di esperienza in una storica ditta del Mantovano. Con l’ingresso del figlio Luca ha introdotto nuove tecnologie, ampliato la squadra ed esteso l’attività a Brescia e Verona.",
+       "foto": {
+        "@file": "foto/mantova.webp"
+       },
+       "descrizione": "Mantova al crepuscolo, vista dal lago"
+      }
+     ],
+     "oggi": [
+      {
+       "_uid": "85eb2f02-ed18-5b6c-b2c2-f856d7f093ec",
+       "component": "storia_oggi",
+       "testo": "Oggi seguiamo internamente ogni fase, dalla carpenteria all’isolamento, con materiali certificati e personale specializzato.",
+       "foto": {
+        "@file": "foto/cantiere.webp"
+       },
+       "descrizione": "La posa di una grande copertura industriale in un cantiere Ghiraldini"
+      }
+     ]
+    }
+   ],
+   "clienti": [
+    {
+     "_uid": "de74797f-777f-5b40-bc4e-b5dd17f21f11",
+     "component": "clienti",
+     "titolo": "Per chi lavoriamo",
+     "gruppi": [
+      {
+       "_uid": "e59564ef-511d-5c72-8856-5986101cac67",
+       "component": "clienti_gruppi",
+       "nome": "Imprese e progettisti",
+       "testo": "Li affianchiamo nelle nuove costruzioni, nelle ristrutturazioni e nei restauri.",
+       "foto": {
+        "@file": "foto/imprese.webp"
+       },
+       "descrizione": "Un muro in calcestruzzo armato in costruzione"
+      },
+      {
+       "_uid": "59872745-eade-5084-8748-8640171f79ea",
+       "component": "clienti_gruppi",
+       "nome": "Aziende ed enti pubblici",
+       "testo": "Interveniamo su capannoni, magazzini ed edifici pubblici.",
+       "foto": {
+        "@file": "foto/aziende.webp"
+       },
+       "descrizione": "La copertura di un capannone industriale vista dall’alto"
+      },
+      {
+       "_uid": "087c2d86-8c9b-505e-8e1c-dd52bc95a4d3",
+       "component": "clienti_gruppi",
+       "nome": "Privati e condomini",
+       "testo": "Proteggiamo case e palazzine, in fase di ristrutturazione o manutenzione.",
+       "foto": {
+        "@file": "foto/case.webp"
+       },
+       "descrizione": "Le coperture piane di due palazzine viste dall’alto"
+      }
+     ],
+     "zone": "Operiamo nelle province di Mantova, Brescia e Verona e valutiamo lavori in tutto il Nord Italia."
+    }
+   ],
+   "partner": [
+    {
+     "_uid": "a360cc64-ea3a-5dd5-9ef6-fa30d4435472",
+     "component": "partner",
+     "titolo": "I nostri partner",
+     "loghi": [
+      {
+       "_uid": "d3c46e15-7fef-53bd-9477-e86a2d887e42",
+       "component": "partner_loghi",
+       "nome": "Index, a Sika company",
+       "logo": {
+        "@file": "partner/index.png"
+       }
+      },
+      {
+       "_uid": "5efa531b-c61f-51b9-aee1-d0735743ec1a",
+       "component": "partner_loghi",
+       "nome": "Volteco, the waterproof technology",
+       "logo": {
+        "@file": "partner/volteco.png"
+       }
+      },
+      {
+       "_uid": "595cb6c8-2205-51d5-b804-c0f29f9ecab7",
+       "component": "partner_loghi",
+       "nome": "Marcegaglia",
+       "logo": {
+        "@file": "partner/marcegaglia.png"
+       }
+      }
+     ]
+    }
+   ],
+   "cantiere": [
+    {
+     "_uid": "23167e75-2da6-567d-b7ff-43f5cefdf5fc",
+     "component": "cantiere",
+     "titolo": "In cantiere",
+     "foto": [
+      {
+       "_uid": "9f6a4d54-f6eb-5ab5-9855-c5fb059ea3e5",
+       "component": "cantiere_foto",
+       "foto": {
+        "@file": "foto/saldatura.webp",
+        "focus": "1134x799:1135x800"
+       },
+       "titolo": "Saldatura a caldo.",
+       "testo": "La fiamma unisce i teli di bitume lungo le sovrapposizioni."
+      },
+      {
+       "_uid": "6545b57d-487e-56b6-9c11-c946c68677e0",
+       "component": "cantiere_foto",
+       "foto": {
+        "@file": "foto/malta.webp",
+        "focus": "840x788:841x789"
+       },
+       "titolo": "Malta cementizia elastica.",
+       "testo": "Si applica in due mani, con la rete di rinforzo."
+      },
+      {
+       "_uid": "856e5f95-ec20-52cd-b832-d089c2d9fbcc",
+       "component": "cantiere_foto",
+       "foto": {
+        "@file": "foto/primer.webp",
+        "focus": "950x773:951x774"
+       },
+       "titolo": "Preparazione del fondo.",
+       "testo": "La superficie viene pulita e trattata prima della posa."
+      }
+     ]
+    }
+   ],
+   "domande": [
+    {
+     "_uid": "2aa68907-3a24-5c71-ab25-07b4a1dfc3f4",
+     "component": "domande",
+     "titolo": "Domande frequenti",
+     "domande": [
+      {
+       "_uid": "5bf58b18-cde3-55f6-9ce2-41fdb141df76",
+       "component": "domande_domande",
+       "domanda": "Lavorate con imprese edili e progettisti?",
+       "risposta": "Sì. Interveniamo come impresa specializzata nelle nuove costruzioni, nelle ristrutturazioni e nei restauri, in accordo con l’impresa e la direzione lavori."
+      },
+      {
+       "_uid": "b85510ae-fbc0-552b-98e3-4100949157f5",
+       "component": "domande_domande",
+       "domanda": "In quale fase del cantiere conviene contattarvi?",
+       "risposta": "Il prima possibile. Se partecipiamo già in fase di progetto possiamo valutare insieme pendenze, scarichi e raccordi, che sono i punti più delicati."
+      },
+      {
+       "_uid": "c7b98ff4-a4e5-5b98-ad38-5101b0addc3a",
+       "component": "domande_domande",
+       "domanda": "Intervenite anche su edifici esistenti?",
+       "risposta": "Sì. Rifacciamo e impermeabilizziamo coperture, terrazze e parti interrate di case, capannoni ed edifici pubblici."
+      },
+      {
+       "_uid": "c17d2676-d73d-5910-ac45-24e863cd541f",
+       "component": "domande_domande",
+       "domanda": "Quanto costa il sopralluogo?",
+       "risposta": "Il sopralluogo e il preventivo sono gratuiti e senza impegno."
+      },
+      {
+       "_uid": "0f3ada14-f06b-58d9-94b7-37f63dabd74c",
+       "component": "domande_domande",
+       "domanda": "Quanto dura un’impermeabilizzazione?",
+       "risposta": "Dipende dal sistema scelto, dalla qualità della posa, dall’esposizione e dalla manutenzione. In buone condizioni un sistema in bitume può superare i 20 anni e uno sintetico i 25."
+      },
+      {
+       "_uid": "9503fe59-3307-5b04-9be1-247aa2746c0e",
+       "component": "domande_domande",
+       "domanda": "Come si sceglie tra bitume e sintetico?",
+       "risposta": "Il bitume è adatto a capannoni e coperture piane o poco inclinate. Il sintetico si applica anche sulle superfici curve e richiede poca manutenzione. La scelta finale dipende dal sopralluogo."
+      }
+     ]
+    }
+   ],
+   "contatti": [
+    {
+     "_uid": "40c3db5b-d926-5a10-927f-a598bbfd22ff",
+     "component": "contatti",
+     "pagina": [
+      {
+       "_uid": "75356e5b-78ca-5a27-b1fa-b529f92258c3",
+       "component": "contatti_pagina",
+       "titolo": "Parliamo del tuo progetto",
+       "testo": "Descrivici l’edificio e la fase in cui si trova. Sopralluogo e preventivo sono gratuiti."
+      }
+     ],
+     "invito": [
+      {
+       "_uid": "82a6a402-9325-5a48-8761-7f4d03cdd96e",
+       "component": "contatti_invito",
+       "titolo": "Parliamo del tuo progetto",
+       "testo": "Sopralluogo e preventivo sono gratuiti, per edifici nuovi e da ristrutturare."
+      }
+     ],
+     "sede": [
+      {
+       "_uid": "b6b7f4a0-af1e-5616-a612-add66e758138",
+       "component": "contatti_sede",
+       "titolo": "Dove siamo"
+      }
+     ]
+    }
+   ],
+   "azienda": [
+    {
+     "_uid": "8a764d96-1e2a-5a52-8315-63ee81496567",
+     "component": "azienda",
+     "nome": "Ghiraldini Impermeabilizzazioni",
+     "nome_breve": "Ghiraldini",
+     "logo": {
+      "@file": "partner/ghiraldini.svg"
+     },
+     "telefono": "0376 849519",
+     "email": "info@copertureghiraldini.com",
+     "via": "Via Zanina 25",
+     "cap": "46040",
+     "comune": "Guidizzolo",
+     "provincia": "MN",
+     "giorni": "Da lunedì a venerdì",
+     "mattina": "8:00-12:00",
+     "pomeriggio": "13:30-18:00",
+     "partita_iva": "02029680200",
+     "anno": "1960",
+     "frase_finale": "Dalle fondamenta al tetto"
+    }
+   ],
+   "google": [
+    {
+     "_uid": "5849ebd7-db88-58c9-a931-96ca8a412975",
+     "component": "google",
+     "titolo": "Ghiraldini Impermeabilizzazioni | Coperture, terrazze e fondazioni a Mantova, Brescia e Verona",
+     "descrizione": "Impermeabilizziamo coperture, terrazze e fondazioni in edifici nuovi e da ristrutturare, per imprese edili, progettisti, aziende e privati nelle province di Mantova, Brescia e Verona. Impresa di famiglia dal 1960.",
+     "descrizione_social": "Coperture, terrazze e fondazioni in edifici nuovi e da ristrutturare, nelle province di Mantova, Brescia e Verona. Sopralluogo e preventivo gratuiti."
+    }
+   ]
+  }
+ },
+ {
+  "name": "Padiglione degli Ufficiali",
+  "slug": "padiglione-degli-ufficiali",
+  "cartella": "progetti",
+  "content": {
+   "_uid": "048f348c-fc42-5d69-92cf-3951419bad41",
+   "component": "progetto",
+   "titolo": "Padiglione degli Ufficiali",
+   "luogo": "Peschiera del Garda",
+   "anno": "2023",
+   "posizione": "1",
+   "presentazione": "Il restauro di un edificio asburgico dell’Ottocento affacciato sull’acqua, a Peschiera del Garda.",
+   "foto": [
+    {
+     "_uid": "909e094a-f774-57d3-91d0-ed02db9eafd7",
+     "component": "progetto_foto",
+     "foto": {
+      "@file": "foto/pad-2023.webp",
+      "focus": "1920x1296:1921x1297"
+     },
+     "descrizione": "Il Padiglione degli Ufficiali lungo il Canale di Mezzo",
+     "didascalia": "2023, dopo il restauro"
+    },
+    {
+     "_uid": "0447f05d-8b6b-545a-8575-8295dd56658f",
+     "component": "progetto_foto",
+     "foto": {
+      "@file": "foto/pad-canale.webp",
+      "focus": "1128x600:1129x601"
+     },
+     "descrizione": "La facciata sul Canale di Mezzo",
+     "didascalia": "2026, la facciata sul canale"
+    },
+    {
+     "_uid": "e572f7eb-9e07-5a97-9117-3f325ceaa1f9",
+     "component": "progetto_foto",
+     "foto": {
+      "@file": "foto/pad-2013.webp",
+      "focus": "900x1004:901x1005"
+     },
+     "descrizione": "La facciata sul parco prima del restauro",
+     "didascalia": "2013, prima del restauro"
+    }
+   ],
+   "intro_titolo": "Un edificio storico nel centro di Peschiera",
+   "intro_testo": "Il Padiglione si trova tra il Canale di Mezzo e il Parco Catullo. Dopo il restauro ospita negozi e ristoranti al piano terra, suite e appartamenti ai piani superiori.",
+   "capitoli": [
+    {
+     "_uid": "33c4a798-a1ae-560e-b821-a0c1e2b6acb6",
+     "component": "progetto_capitoli",
+     "titolo": "La storia",
+     "testo": "Il Genio militare austriaco costruì il Padiglione per gli ufficiali della fortezza, che vi abitavano con le famiglie e i domestici. Peschiera era una delle quattro città del Quadrilatero, il sistema difensivo del Lombardo-Veneto.\n\nIn seguito è stato adibito a caserma dei Carabinieri, a scuola e ad alloggi popolari.",
+     "foto": {
+      "@file": "foto/pad-fortezza.webp"
+     },
+     "descrizione": "Le mura della fortezza di Peschiera",
+     "didascalia": "Le mura della fortezza di Peschiera",
+     "dati": [
+      {
+       "_uid": "d65e1582-9210-5048-a060-16be5179a7de",
+       "component": "progetto_capitoli_dati",
+       "voce": "1856",
+       "valore": "completamento dell’edificio"
+      },
+      {
+       "_uid": "7bc945d3-c54a-5a81-822d-98e0a62e564a",
+       "component": "progetto_capitoli_dati",
+       "voce": "29",
+       "valore": "appartamenti per gli ufficiali"
+      },
+      {
+       "_uid": "4b579eff-5c5c-5b92-9a68-69b0ece44b06",
+       "component": "progetto_capitoli_dati",
+       "voce": "180 m",
+       "valore": "lunghezza della facciata"
+      }
+     ]
+    },
+    {
+     "_uid": "097a18ac-eb1a-540f-b657-c690012ab96c",
+     "component": "progetto_capitoli",
+     "titolo": "Il restauro",
+     "testo": "Il gruppo Ristoclassique ha acquistato l’edificio nel 2018 e ne ha avviato il recupero in accordo con la Soprintendenza.\n\nDurante i lavori sono state eliminate le aggiunte successive e sono stati realizzati intonaci a calce. Gli infissi sono stati ricostruiti sui disegni originali, conservati negli archivi di Vienna.",
+     "foto": {
+      "@file": "foto/pad-prima.webp"
+     },
+     "descrizione": "La facciata prima del restauro, nel 2013",
+     "didascalia": "La facciata prima del restauro, nel 2013",
+     "dati": [
+      {
+       "_uid": "3a5282f4-2182-51c9-8193-810f0b0c35b0",
+       "component": "progetto_capitoli_dati",
+       "voce": "2021",
+       "valore": "inizio dei lavori"
+      },
+      {
+       "_uid": "2cb973ae-ee43-520c-99d1-3e12c0f0f09d",
+       "component": "progetto_capitoli_dati",
+       "voce": "2023",
+       "valore": "riapertura al pubblico"
+      },
+      {
+       "_uid": "a2504528-a71a-5e3b-8406-e18cfec9b35d",
+       "component": "progetto_capitoli_dati",
+       "voce": "Unesco",
+       "valore": "la fortezza è patrimonio dell’umanità dal 2017"
+      }
+     ]
+    },
+    {
+     "_uid": "4caaa4ac-024a-554d-804a-9124df012fbe",
+     "component": "progetto_capitoli",
+     "titolo": "Il progetto e le imprese",
+     "foto": {
+      "@file": "foto/pad-facciata.webp"
+     },
+     "descrizione": "La facciata sul canale dopo il restauro",
+     "didascalia": "La facciata sul canale dopo il restauro",
+     "dati": [
+      {
+       "_uid": "c55bfd42-dc0f-58a7-8526-10ebf17b4a65",
+       "component": "progetto_capitoli_dati",
+       "voce": "Impresa edile",
+       "valore": "Cressoni Costruzioni"
+      },
+      {
+       "_uid": "e06b084e-2b7c-5eb8-834a-3b70dc4dafe5",
+       "component": "progetto_capitoli_dati",
+       "voce": "Restauro",
+       "valore": "Lithos, per gli elementi architettonici esterni"
+      },
+      {
+       "_uid": "b15b6ac8-3d0a-5f2a-8e1a-437eefe0f368",
+       "component": "progetto_capitoli_dati",
+       "voce": "Progetto",
+       "valore": "Alfredo Pasquetto, architetto"
+      }
+     ]
+    },
+    {
+     "_uid": "01b62f91-cfe6-549c-8b44-0f6c1aea459b",
+     "component": "progetto_capitoli",
+     "titolo": "Il contributo di Ghiraldini",
+     "testo": "Abbiamo contribuito al restauro eseguendo le opere di impermeabilizzazione.\n\nIn un edificio storico questo lavoro protegge le strutture esistenti dall’acqua senza alterare l’aspetto originale.\n\nDurante il restauro gran parte della copertura è stata sostituita nel rispetto delle geometrie originali, con l’inserimento di nuovi abbaini e pozzi di luce.",
+     "foto": {
+      "@file": "foto/pad-tetto.webp"
+     },
+     "descrizione": "La copertura restaurata, con i nuovi abbaini",
+     "didascalia": "La copertura restaurata, con i nuovi abbaini",
+     "dati": []
+    }
+   ],
+   "crediti": "Fotografie: [HeavenMI](https://commons.wikimedia.org/wiki/File:Peschiera_del_Garda_-_Padiglione_Grandi_Ufficiali.jpg) (2023), [Fabio Pani](https://commons.wikimedia.org/wiki/File:Canale_di_Mezzo_and_Caserma_XXV_Aprile,_Peschiera_del_Garda,_Italy.jpg) (2026) e [Krzysztof Golik](https://commons.wikimedia.org/wiki/File:Fortress_of_Peschiera_del_Garda_%284%29.jpg) (fortezza), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it); [Massimo Telò](https://commons.wikimedia.org/wiki/File:Peschiera-Padiglione_Grandi_Ufficiali.JPG) (2013), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.it). Immagini ritagliate e ritoccate nel colore."
+  }
+ }
+]

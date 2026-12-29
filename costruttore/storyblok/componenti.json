@@ -1,0 +1,1797 @@
+[
+ {
+  "name": "casa_inizio",
+  "display_name": "Apertura",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 150
+   },
+   "nota": {
+    "type": "text",
+    "pos": 2,
+    "display_name": "Riga in evidenza",
+    "max_length": 36
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_dove",
+  "display_name": "Dove interveniamo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 105
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_problema",
+  "display_name": "Il problema",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 105
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_bitume_fasi",
+  "display_name": "Fase",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome della fase",
+    "required": true,
+    "max_length": 22
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Spiegazione",
+    "required": true,
+    "max_length": 108
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "casa_bitume",
+  "display_name": "Coperture in bitume",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 26
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Presentazione",
+    "required": true,
+    "max_length": 105
+   },
+   "fasi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Fasi",
+    "required": true,
+    "description": "Sono 5 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_bitume_fasi"
+    ],
+    "minimum": 5,
+    "maximum": 5
+   },
+   "vantaggio": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Vantaggio, in evidenza",
+    "max_length": 52
+   },
+   "uso": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Per che cosa è adatto",
+    "max_length": 66
+   },
+   "etichetta": {
+    "type": "text",
+    "pos": 5,
+    "display_name": "Etichetta sul disegno della casa",
+    "required": true,
+    "max_length": 28
+   },
+   "materiale": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "Materiale, sotto l’etichetta",
+    "required": true,
+    "max_length": 24
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_sintetico_fasi",
+  "display_name": "Fase",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome della fase",
+    "required": true,
+    "max_length": 22
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Spiegazione",
+    "required": true,
+    "max_length": 108
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "casa_sintetico",
+  "display_name": "Coperture sintetiche",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 26
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Presentazione",
+    "required": true,
+    "max_length": 105
+   },
+   "fasi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Fasi",
+    "required": true,
+    "description": "Sono 3 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_sintetico_fasi"
+    ],
+    "minimum": 3,
+    "maximum": 3
+   },
+   "vantaggio": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Vantaggio, in evidenza",
+    "max_length": 52
+   },
+   "uso": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Per che cosa è adatto",
+    "max_length": 66
+   },
+   "etichetta": {
+    "type": "text",
+    "pos": 5,
+    "display_name": "Etichetta sul disegno della casa",
+    "required": true,
+    "max_length": 28
+   },
+   "materiale": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "Materiale, sotto l’etichetta",
+    "required": true,
+    "max_length": 24
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_terrazze_fasi",
+  "display_name": "Fase",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome della fase",
+    "required": true,
+    "max_length": 22
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Spiegazione",
+    "required": true,
+    "max_length": 108
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "casa_terrazze",
+  "display_name": "Terrazze",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 26
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Presentazione",
+    "required": true,
+    "max_length": 105
+   },
+   "fasi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Fasi",
+    "required": true,
+    "description": "Sono 4 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_terrazze_fasi"
+    ],
+    "minimum": 4,
+    "maximum": 4
+   },
+   "vantaggio": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Vantaggio, in evidenza",
+    "max_length": 52
+   },
+   "uso": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Per che cosa è adatto",
+    "max_length": 66
+   },
+   "etichetta": {
+    "type": "text",
+    "pos": 5,
+    "display_name": "Etichetta sul disegno della casa",
+    "required": true,
+    "max_length": 28
+   },
+   "materiale": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "Materiale, sotto l’etichetta",
+    "required": true,
+    "max_length": 24
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_fondazioni_fasi",
+  "display_name": "Fase",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome della fase",
+    "required": true,
+    "max_length": 22
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Spiegazione",
+    "required": true,
+    "max_length": 108
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "casa_fondazioni",
+  "display_name": "Fondazioni e interrati",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 26
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Presentazione",
+    "required": true,
+    "max_length": 105
+   },
+   "fasi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Fasi",
+    "required": true,
+    "description": "Sono 3 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_fondazioni_fasi"
+    ],
+    "minimum": 3,
+    "maximum": 3
+   },
+   "vantaggio": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Vantaggio, in evidenza",
+    "max_length": 52
+   },
+   "uso": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Per che cosa è adatto",
+    "max_length": 66
+   },
+   "etichetta": {
+    "type": "text",
+    "pos": 5,
+    "display_name": "Etichetta sul disegno della casa",
+    "required": true,
+    "max_length": 28
+   },
+   "materiale": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "Materiale, sotto l’etichetta",
+    "required": true,
+    "max_length": 24
+   },
+   "marchio_testo": {
+    "type": "text",
+    "pos": 7,
+    "display_name": "Frase sopra il marchio",
+    "max_length": 56
+   },
+   "marchio_nome": {
+    "type": "text",
+    "pos": 8,
+    "display_name": "Nome del marchio",
+    "max_length": 30
+   },
+   "marchio_logo": {
+    "type": "asset",
+    "pos": 9,
+    "display_name": "Logo del marchio",
+    "description": "Meglio PNG con sfondo trasparente o bianco.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa_risultato",
+  "display_name": "Prima e dopo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 105
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "casa",
+  "display_name": "La casa (solo i testi)",
+  "schema": {
+   "inizio": {
+    "type": "bloks",
+    "pos": 0,
+    "display_name": "Apertura",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_inizio"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "dove": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Dove interveniamo",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_dove"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "problema": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Il problema",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_problema"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "bitume": {
+    "type": "bloks",
+    "pos": 3,
+    "display_name": "Coperture in bitume",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_bitume"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "sintetico": {
+    "type": "bloks",
+    "pos": 4,
+    "display_name": "Coperture sintetiche",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_sintetico"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "terrazze": {
+    "type": "bloks",
+    "pos": 5,
+    "display_name": "Terrazze",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_terrazze"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "fondazioni": {
+    "type": "bloks",
+    "pos": 6,
+    "display_name": "Fondazioni e interrati",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_fondazioni"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "risultato": {
+    "type": "bloks",
+    "pos": 7,
+    "display_name": "Prima e dopo",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa_risultato"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   }
+  },
+  "is_root": false,
+  "is_nestable": true
+ },
+ {
+  "name": "sistemi_apertura",
+  "display_name": "Schermata di apertura",
+  "schema": {
+   "titolo": {
+    "type": "textarea",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "description": "Andate a capo dove volete spezzare il titolo.",
+    "max_length": 60
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 220
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "sistemi_sistemi",
+  "display_name": "Sistema",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome",
+    "required": true,
+    "max_length": 30
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 150
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   },
+   "fasi": {
+    "type": "option",
+    "pos": 4,
+    "display_name": "Collegamento alla casa",
+    "options": [
+     {
+      "name": "Coperture in bitume",
+      "value": "bitume",
+      "_uid": "7c9807a0-cafe-5cb9-aec2-1243b1e4fe05"
+     },
+     {
+      "name": "Coperture sintetiche",
+      "value": "sintetico",
+      "_uid": "2c77e07a-6182-5d63-84a8-0f2335667865"
+     },
+     {
+      "name": "Terrazze",
+      "value": "terrazze",
+      "_uid": "76780745-ddd6-5f8d-bd4d-01917591bf67"
+     },
+     {
+      "name": "Fondazioni e interrati",
+      "value": "fondazioni",
+      "_uid": "d462ac9b-414a-5fc0-bbdb-6fae9ea6f087"
+     }
+    ]
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "sistemi",
+  "display_name": "I sistemi",
+  "schema": {
+   "apertura": {
+    "type": "bloks",
+    "pos": 0,
+    "display_name": "Schermata di apertura",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "sistemi_apertura"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "titolo": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Titolo dell’elenco",
+    "required": true,
+    "max_length": 30
+   },
+   "sistemi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Sistemi",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "sistemi_sistemi"
+    ],
+    "minimum": 1,
+    "maximum": 6
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "metodo_passi",
+  "display_name": "Passo",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome",
+    "required": true,
+    "max_length": 26
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 170
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "metodo",
+  "display_name": "Come lavoriamo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "passi": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Passi",
+    "required": true,
+    "description": "Sono sempre 4.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "metodo_passi"
+    ],
+    "minimum": 4,
+    "maximum": 4
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "storia_ieri",
+  "display_name": "La storia",
+  "schema": {
+   "testo": {
+    "type": "textarea",
+    "pos": 0,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 300
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 1,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 2,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   }
+  },
+  "is_root": false,
+  "is_nestable": true
+ },
+ {
+  "name": "storia_oggi",
+  "display_name": "Oggi",
+  "schema": {
+   "testo": {
+    "type": "textarea",
+    "pos": 0,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 300
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 1,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 2,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   }
+  },
+  "is_root": false,
+  "is_nestable": true
+ },
+ {
+  "name": "storia",
+  "display_name": "L’azienda",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 45
+   },
+   "ieri": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "La storia",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "storia_ieri"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "oggi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Oggi",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "storia_oggi"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "clienti_gruppi",
+  "display_name": "Gruppo",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome",
+    "required": true,
+    "max_length": 34
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 110
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "clienti",
+  "display_name": "Per chi lavoriamo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "gruppi": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Gruppi",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "clienti_gruppi"
+    ],
+    "minimum": 2,
+    "maximum": 4
+   },
+   "zone": {
+    "type": "textarea",
+    "pos": 2,
+    "display_name": "Zone in cui lavorate",
+    "required": true,
+    "max_length": 160
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "partner_loghi",
+  "display_name": "Logo",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome dell’azienda",
+    "required": true,
+    "max_length": 50
+   },
+   "logo": {
+    "type": "asset",
+    "pos": 1,
+    "display_name": "Logo",
+    "required": true,
+    "description": "PNG con sfondo trasparente o bianco. Pubblicate solo loghi che avete il permesso di usare.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "partner",
+  "display_name": "Partner",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "loghi": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Loghi",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "partner_loghi"
+    ],
+    "minimum": 1,
+    "maximum": 8
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "cantiere_foto",
+  "display_name": "Foto",
+  "schema": {
+   "foto": {
+    "type": "asset",
+    "pos": 0,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "titolo": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 40
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 2,
+    "display_name": "Testo",
+    "max_length": 110
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "cantiere",
+  "display_name": "In cantiere (foto)",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   },
+   "foto": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Foto",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "cantiere_foto"
+    ],
+    "minimum": 1,
+    "maximum": 12
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "domande_domande",
+  "display_name": "Domanda",
+  "schema": {
+   "domanda": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Domanda",
+    "required": true,
+    "max_length": 90
+   },
+   "risposta": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Risposta",
+    "required": true,
+    "max_length": 600
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "domanda"
+ },
+ {
+  "name": "domande",
+  "display_name": "Domande frequenti",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 34
+   },
+   "domande": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Domande",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "domande_domande"
+    ],
+    "minimum": 1,
+    "maximum": 15
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "contatti_pagina",
+  "display_name": "Pagina Contatti",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 36
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 160
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "contatti_invito",
+  "display_name": "Invito in fondo alla pagina",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 36
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "required": true,
+    "max_length": 140
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "contatti_sede",
+  "display_name": "Dove siamo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 30
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "contatti",
+  "display_name": "Contatti e inviti",
+  "schema": {
+   "pagina": {
+    "type": "bloks",
+    "pos": 0,
+    "display_name": "Pagina Contatti",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "contatti_pagina"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "invito": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "Invito in fondo alla pagina",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "contatti_invito"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "sede": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "Dove siamo",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "contatti_sede"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   }
+  },
+  "is_root": false,
+  "is_nestable": true
+ },
+ {
+  "name": "azienda",
+  "display_name": "Recapiti e orari",
+  "schema": {
+   "nome": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome dell’azienda",
+    "required": true,
+    "max_length": 60
+   },
+   "nome_breve": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Nome breve, accanto al logo",
+    "required": true,
+    "max_length": 20
+   },
+   "logo": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Logo dell’azienda",
+    "required": true,
+    "description": "Meglio SVG o PNG con sfondo trasparente.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "telefono": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Telefono",
+    "required": true,
+    "description": "Solo numeri e spazi, senza +39.",
+    "max_length": 20
+   },
+   "email": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Email",
+    "required": true,
+    "max_length": 80
+   },
+   "via": {
+    "type": "text",
+    "pos": 5,
+    "display_name": "Via e numero",
+    "required": true,
+    "max_length": 60
+   },
+   "cap": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "CAP",
+    "required": true,
+    "max_length": 5
+   },
+   "comune": {
+    "type": "text",
+    "pos": 7,
+    "display_name": "Comune",
+    "required": true,
+    "max_length": 40
+   },
+   "provincia": {
+    "type": "text",
+    "pos": 8,
+    "display_name": "Provincia",
+    "required": true,
+    "max_length": 2
+   },
+   "giorni": {
+    "type": "option",
+    "pos": 9,
+    "display_name": "Giorni di apertura",
+    "required": true,
+    "options": [
+     {
+      "name": "Da lunedì a venerdì",
+      "value": "Da lunedì a venerdì",
+      "_uid": "a28a710c-529f-579e-81af-8583e5844977"
+     },
+     {
+      "name": "Da lunedì a sabato",
+      "value": "Da lunedì a sabato",
+      "_uid": "1345a14e-2e5a-5e04-8fee-9ca9c46abe30"
+     },
+     {
+      "name": "Tutti i giorni",
+      "value": "Tutti i giorni",
+      "_uid": "f0cf77a4-0f74-5237-a637-8a8d7ac8c168"
+     }
+    ]
+   },
+   "mattina": {
+    "type": "text",
+    "pos": 10,
+    "display_name": "Orario",
+    "required": true,
+    "description": "Per esempio: 8:00-12:00",
+    "max_length": 11
+   },
+   "pomeriggio": {
+    "type": "text",
+    "pos": 11,
+    "display_name": "Secondo orario",
+    "description": "Facoltativo.",
+    "max_length": 11
+   },
+   "partita_iva": {
+    "type": "text",
+    "pos": 12,
+    "display_name": "Partita IVA",
+    "required": true,
+    "max_length": 11
+   },
+   "anno": {
+    "type": "number",
+    "pos": 13,
+    "display_name": "Anno di fondazione",
+    "required": true,
+    "description": "Lo legge Google. Il titolo «Un’impresa di famiglia dal…» si cambia in «L’azienda».",
+    "min_value": 1900,
+    "max_value": 2100,
+    "decimals": 0
+   },
+   "frase_finale": {
+    "type": "text",
+    "pos": 14,
+    "display_name": "Frase in fondo al sito",
+    "required": true,
+    "max_length": 40
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "nome"
+ },
+ {
+  "name": "google",
+  "display_name": "Testi per Google",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo nei risultati",
+    "required": true,
+    "description": "Google di solito ne mostra circa 60 caratteri.",
+    "max_length": 100
+   },
+   "descrizione": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Descrizione nei risultati",
+    "required": true,
+    "max_length": 230
+   },
+   "descrizione_social": {
+    "type": "textarea",
+    "pos": 2,
+    "display_name": "Descrizione quando si condivide il link",
+    "required": true,
+    "max_length": 200
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "progetto_foto",
+  "display_name": "Foto",
+  "schema": {
+   "foto": {
+    "type": "asset",
+    "pos": 0,
+    "display_name": "Foto",
+    "required": true,
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   },
+   "didascalia": {
+    "type": "text",
+    "pos": 2,
+    "display_name": "Didascalia",
+    "max_length": 60
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "didascalia"
+ },
+ {
+  "name": "progetto_capitoli_dati",
+  "display_name": "Dato",
+  "schema": {
+   "voce": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Dato",
+    "required": true,
+    "description": "Per esempio: 1.200 m², 2025, Impresa edile",
+    "max_length": 22
+   },
+   "valore": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Spiegazione",
+    "required": true,
+    "max_length": 70
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "voce"
+ },
+ {
+  "name": "progetto_capitoli",
+  "display_name": "Capitolo",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Titolo",
+    "required": true,
+    "max_length": 45
+   },
+   "testo": {
+    "type": "textarea",
+    "pos": 1,
+    "display_name": "Testo",
+    "description": "Lasciate una riga vuota per andare a un nuovo paragrafo.",
+    "max_length": 900
+   },
+   "foto": {
+    "type": "asset",
+    "pos": 2,
+    "display_name": "Foto",
+    "description": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo. Con lo strumento «Focus» scegliete il punto da tenere sempre in vista.",
+    "filetypes": [
+     "images"
+    ],
+    "allow_external_url": false
+   },
+   "descrizione": {
+    "type": "text",
+    "pos": 3,
+    "display_name": "Descrizione della foto",
+    "description": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+    "max_length": 140
+   },
+   "didascalia": {
+    "type": "text",
+    "pos": 4,
+    "display_name": "Didascalia",
+    "max_length": 70
+   },
+   "dati": {
+    "type": "bloks",
+    "pos": 5,
+    "display_name": "Dati",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "progetto_capitoli_dati"
+    ],
+    "minimum": 0,
+    "maximum": 4
+   }
+  },
+  "is_root": false,
+  "is_nestable": true,
+  "preview_field": "didascalia"
+ },
+ {
+  "name": "progetto",
+  "display_name": "Progetto",
+  "schema": {
+   "titolo": {
+    "type": "text",
+    "pos": 0,
+    "display_name": "Nome del progetto",
+    "required": true,
+    "max_length": 60
+   },
+   "luogo": {
+    "type": "text",
+    "pos": 1,
+    "display_name": "Comune",
+    "required": true,
+    "description": "Per esempio: Desenzano del Garda (BS). Aiuta a farsi trovare in zona.",
+    "max_length": 50
+   },
+   "anno": {
+    "type": "text",
+    "pos": 2,
+    "display_name": "Anno",
+    "max_length": 20
+   },
+   "posizione": {
+    "type": "number",
+    "pos": 3,
+    "display_name": "Posizione",
+    "required": true,
+    "description": "1 = progetto principale, quello che si apre da «Progetti». Gli altri compaiono sotto, in ordine.",
+    "min_value": 1,
+    "max_value": 99,
+    "decimals": 0
+   },
+   "presentazione": {
+    "type": "textarea",
+    "pos": 4,
+    "display_name": "Presentazione",
+    "required": true,
+    "description": "Una o due frasi, sotto il nome.",
+    "max_length": 180
+   },
+   "foto": {
+    "type": "bloks",
+    "pos": 5,
+    "display_name": "Foto",
+    "required": true,
+    "description": "La prima è quella principale. Usate solo foto vostre o di cui avete il permesso.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "progetto_foto"
+    ],
+    "minimum": 1,
+    "maximum": 8
+   },
+   "intro_titolo": {
+    "type": "text",
+    "pos": 6,
+    "display_name": "Titolo dell’introduzione",
+    "max_length": 60
+   },
+   "intro_testo": {
+    "type": "textarea",
+    "pos": 7,
+    "display_name": "Introduzione",
+    "max_length": 600
+   },
+   "capitoli": {
+    "type": "bloks",
+    "pos": 8,
+    "display_name": "Capitoli",
+    "description": "Facoltativi: il problema, la soluzione, le fasi del lavoro.",
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "progetto_capitoli"
+    ],
+    "minimum": 0,
+    "maximum": 6
+   },
+   "crediti": {
+    "type": "textarea",
+    "pos": 9,
+    "display_name": "Autori delle foto",
+    "description": "Facoltativo. Per un collegamento: [nome](https://indirizzo)",
+    "max_length": 1600
+   }
+  },
+  "is_root": true,
+  "is_nestable": false,
+  "preview_field": "titolo"
+ },
+ {
+  "name": "sito",
+  "display_name": "Pagina principale",
+  "schema": {
+   "casa": {
+    "type": "bloks",
+    "pos": 1,
+    "display_name": "La casa (solo i testi)",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "casa"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "sistemi": {
+    "type": "bloks",
+    "pos": 2,
+    "display_name": "I sistemi",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "sistemi"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "metodo": {
+    "type": "bloks",
+    "pos": 3,
+    "display_name": "Come lavoriamo",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "metodo"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "storia": {
+    "type": "bloks",
+    "pos": 4,
+    "display_name": "L’azienda",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "storia"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "clienti": {
+    "type": "bloks",
+    "pos": 5,
+    "display_name": "Per chi lavoriamo",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "clienti"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "partner": {
+    "type": "bloks",
+    "pos": 6,
+    "display_name": "Partner",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "partner"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "cantiere": {
+    "type": "bloks",
+    "pos": 7,
+    "display_name": "In cantiere (foto)",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "cantiere"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "domande": {
+    "type": "bloks",
+    "pos": 8,
+    "display_name": "Domande frequenti",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "domande"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "contatti": {
+    "type": "bloks",
+    "pos": 9,
+    "display_name": "Contatti e inviti",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "contatti"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "azienda": {
+    "type": "bloks",
+    "pos": 10,
+    "display_name": "Recapiti e orari",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "azienda"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "google": {
+    "type": "bloks",
+    "pos": 11,
+    "display_name": "Testi per Google",
+    "required": true,
+    "restrict_type": "",
+    "restrict_components": true,
+    "component_whitelist": [
+     "google"
+    ],
+    "minimum": 1,
+    "maximum": 1
+   },
+   "tab-dati": {
+    "type": "tab",
+    "display_name": "Recapiti e Google",
+    "pos": 50,
+    "keys": [
+     "azienda",
+     "google"
+    ]
+   }
+  },
+  "is_root": true,
+  "is_nestable": false
+ }
+]

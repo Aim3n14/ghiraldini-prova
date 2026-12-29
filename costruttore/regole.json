@@ -1,0 +1,1390 @@
+[
+ {
+  "n": "casa",
+  "e": "La casa (solo i testi)",
+  "campi": [
+   {
+    "n": "inizio",
+    "e": "Apertura",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 150
+     },
+     {
+      "n": "nota",
+      "e": "Riga in evidenza",
+      "t": "string",
+      "max": 36
+     }
+    ]
+   },
+   {
+    "n": "dove",
+    "e": "Dove interveniamo",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     }
+    ]
+   },
+   {
+    "n": "problema",
+    "e": "Il problema",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     }
+    ]
+   },
+   {
+    "n": "bitume",
+    "e": "Coperture in bitume",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 26
+     },
+     {
+      "n": "testo",
+      "e": "Presentazione",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     },
+     {
+      "n": "fasi",
+      "e": "Fasi",
+      "t": "object",
+      "obbligo": true,
+      "aiuto": "Sono 5 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+      "lista": {
+       "min": 5,
+       "max": 5
+      },
+      "campi": [
+       {
+        "n": "nome",
+        "e": "Nome della fase",
+        "t": "string",
+        "obbligo": true,
+        "max": 22
+       },
+       {
+        "n": "testo",
+        "e": "Spiegazione",
+        "t": "text",
+        "obbligo": true,
+        "max": 108
+       }
+      ]
+     },
+     {
+      "n": "vantaggio",
+      "e": "Vantaggio, in evidenza",
+      "t": "string",
+      "max": 52
+     },
+     {
+      "n": "uso",
+      "e": "Per che cosa è adatto",
+      "t": "string",
+      "max": 66
+     },
+     {
+      "n": "etichetta",
+      "e": "Etichetta sul disegno della casa",
+      "t": "string",
+      "obbligo": true,
+      "max": 28
+     },
+     {
+      "n": "materiale",
+      "e": "Materiale, sotto l’etichetta",
+      "t": "string",
+      "obbligo": true,
+      "max": 24
+     }
+    ]
+   },
+   {
+    "n": "sintetico",
+    "e": "Coperture sintetiche",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 26
+     },
+     {
+      "n": "testo",
+      "e": "Presentazione",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     },
+     {
+      "n": "fasi",
+      "e": "Fasi",
+      "t": "object",
+      "obbligo": true,
+      "aiuto": "Sono 3 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+      "lista": {
+       "min": 3,
+       "max": 3
+      },
+      "campi": [
+       {
+        "n": "nome",
+        "e": "Nome della fase",
+        "t": "string",
+        "obbligo": true,
+        "max": 22
+       },
+       {
+        "n": "testo",
+        "e": "Spiegazione",
+        "t": "text",
+        "obbligo": true,
+        "max": 108
+       }
+      ]
+     },
+     {
+      "n": "vantaggio",
+      "e": "Vantaggio, in evidenza",
+      "t": "string",
+      "max": 52
+     },
+     {
+      "n": "uso",
+      "e": "Per che cosa è adatto",
+      "t": "string",
+      "max": 66
+     },
+     {
+      "n": "etichetta",
+      "e": "Etichetta sul disegno della casa",
+      "t": "string",
+      "obbligo": true,
+      "max": 28
+     },
+     {
+      "n": "materiale",
+      "e": "Materiale, sotto l’etichetta",
+      "t": "string",
+      "obbligo": true,
+      "max": 24
+     }
+    ]
+   },
+   {
+    "n": "terrazze",
+    "e": "Terrazze",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 26
+     },
+     {
+      "n": "testo",
+      "e": "Presentazione",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     },
+     {
+      "n": "fasi",
+      "e": "Fasi",
+      "t": "object",
+      "obbligo": true,
+      "aiuto": "Sono 4 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+      "lista": {
+       "min": 4,
+       "max": 4
+      },
+      "campi": [
+       {
+        "n": "nome",
+        "e": "Nome della fase",
+        "t": "string",
+        "obbligo": true,
+        "max": 22
+       },
+       {
+        "n": "testo",
+        "e": "Spiegazione",
+        "t": "text",
+        "obbligo": true,
+        "max": 108
+       }
+      ]
+     },
+     {
+      "n": "vantaggio",
+      "e": "Vantaggio, in evidenza",
+      "t": "string",
+      "max": 52
+     },
+     {
+      "n": "uso",
+      "e": "Per che cosa è adatto",
+      "t": "string",
+      "max": 66
+     },
+     {
+      "n": "etichetta",
+      "e": "Etichetta sul disegno della casa",
+      "t": "string",
+      "obbligo": true,
+      "max": 28
+     },
+     {
+      "n": "materiale",
+      "e": "Materiale, sotto l’etichetta",
+      "t": "string",
+      "obbligo": true,
+      "max": 24
+     }
+    ]
+   },
+   {
+    "n": "fondazioni",
+    "e": "Fondazioni e interrati",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 26
+     },
+     {
+      "n": "testo",
+      "e": "Presentazione",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     },
+     {
+      "n": "fasi",
+      "e": "Fasi",
+      "t": "object",
+      "obbligo": true,
+      "aiuto": "Sono 3 e seguono le immagini della casa: si possono riscrivere, non aggiungere né spostare.",
+      "lista": {
+       "min": 3,
+       "max": 3
+      },
+      "campi": [
+       {
+        "n": "nome",
+        "e": "Nome della fase",
+        "t": "string",
+        "obbligo": true,
+        "max": 22
+       },
+       {
+        "n": "testo",
+        "e": "Spiegazione",
+        "t": "text",
+        "obbligo": true,
+        "max": 108
+       }
+      ]
+     },
+     {
+      "n": "vantaggio",
+      "e": "Vantaggio, in evidenza",
+      "t": "string",
+      "max": 52
+     },
+     {
+      "n": "uso",
+      "e": "Per che cosa è adatto",
+      "t": "string",
+      "max": 66
+     },
+     {
+      "n": "etichetta",
+      "e": "Etichetta sul disegno della casa",
+      "t": "string",
+      "obbligo": true,
+      "max": 28
+     },
+     {
+      "n": "materiale",
+      "e": "Materiale, sotto l’etichetta",
+      "t": "string",
+      "obbligo": true,
+      "max": 24
+     },
+     {
+      "n": "marchio_testo",
+      "e": "Frase sopra il marchio",
+      "t": "string",
+      "max": 56
+     },
+     {
+      "n": "marchio_nome",
+      "e": "Nome del marchio",
+      "t": "string",
+      "max": 30
+     },
+     {
+      "n": "marchio_logo",
+      "e": "Logo del marchio",
+      "t": "image",
+      "aiuto": "Meglio PNG con sfondo trasparente o bianco.",
+      "cartella": "loghi"
+     }
+    ]
+   },
+   {
+    "n": "risultato",
+    "e": "Prima e dopo",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 105
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "sistemi",
+  "e": "I sistemi",
+  "campi": [
+   {
+    "n": "apertura",
+    "e": "Schermata di apertura",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "text",
+      "obbligo": true,
+      "aiuto": "Andate a capo dove volete spezzare il titolo.",
+      "max": 60
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 220
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   },
+   {
+    "n": "titolo",
+    "e": "Titolo dell’elenco",
+    "t": "string",
+    "obbligo": true,
+    "max": 30
+   },
+   {
+    "n": "sistemi",
+    "e": "Sistemi",
+    "t": "object",
+    "obbligo": true,
+    "lista": {
+     "min": 1,
+     "max": 6
+    },
+    "campi": [
+     {
+      "n": "nome",
+      "e": "Nome",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 150
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "fasi",
+      "e": "Collegamento alla casa",
+      "t": "select",
+      "scelte": [
+       {
+        "value": "bitume",
+        "label": "Coperture in bitume"
+       },
+       {
+        "value": "sintetico",
+        "label": "Coperture sintetiche"
+       },
+       {
+        "value": "terrazze",
+        "label": "Terrazze"
+       },
+       {
+        "value": "fondazioni",
+        "label": "Fondazioni e interrati"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "metodo",
+  "e": "Come lavoriamo",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 30
+   },
+   {
+    "n": "passi",
+    "e": "Passi",
+    "t": "object",
+    "obbligo": true,
+    "aiuto": "Sono sempre 4.",
+    "lista": {
+     "min": 4,
+     "max": 4
+    },
+    "campi": [
+     {
+      "n": "nome",
+      "e": "Nome",
+      "t": "string",
+      "obbligo": true,
+      "max": 26
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 170
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "storia",
+  "e": "L’azienda",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 45
+   },
+   {
+    "n": "ieri",
+    "e": "La storia",
+    "t": "object",
+    "campi": [
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 300
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   },
+   {
+    "n": "oggi",
+    "e": "Oggi",
+    "t": "object",
+    "campi": [
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 300
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "clienti",
+  "e": "Per chi lavoriamo",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 30
+   },
+   {
+    "n": "gruppi",
+    "e": "Gruppi",
+    "t": "object",
+    "obbligo": true,
+    "lista": {
+     "min": 2,
+     "max": 4
+    },
+    "campi": [
+     {
+      "n": "nome",
+      "e": "Nome",
+      "t": "string",
+      "obbligo": true,
+      "max": 34
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 110
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   },
+   {
+    "n": "zone",
+    "e": "Zone in cui lavorate",
+    "t": "text",
+    "obbligo": true,
+    "max": 160
+   }
+  ]
+ },
+ {
+  "n": "partner",
+  "e": "Partner",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 30
+   },
+   {
+    "n": "loghi",
+    "e": "Loghi",
+    "t": "object",
+    "obbligo": true,
+    "lista": {
+     "min": 1,
+     "max": 8
+    },
+    "campi": [
+     {
+      "n": "nome",
+      "e": "Nome dell’azienda",
+      "t": "string",
+      "obbligo": true,
+      "max": 50
+     },
+     {
+      "n": "logo",
+      "e": "Logo",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "PNG con sfondo trasparente o bianco. Pubblicate solo loghi che avete il permesso di usare.",
+      "cartella": "loghi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "cantiere",
+  "e": "In cantiere (foto)",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 30
+   },
+   {
+    "n": "foto",
+    "e": "Foto",
+    "t": "object",
+    "obbligo": true,
+    "lista": {
+     "min": 1,
+     "max": 12
+    },
+    "campi": [
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 40
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "max": 110
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "domande",
+  "e": "Domande frequenti",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo",
+    "t": "string",
+    "obbligo": true,
+    "max": 34
+   },
+   {
+    "n": "domande",
+    "e": "Domande",
+    "t": "object",
+    "obbligo": true,
+    "lista": {
+     "min": 1,
+     "max": 15
+    },
+    "campi": [
+     {
+      "n": "domanda",
+      "e": "Domanda",
+      "t": "string",
+      "obbligo": true,
+      "max": 90
+     },
+     {
+      "n": "risposta",
+      "e": "Risposta",
+      "t": "text",
+      "obbligo": true,
+      "max": 600
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "contatti",
+  "e": "Contatti e inviti",
+  "campi": [
+   {
+    "n": "pagina",
+    "e": "Pagina Contatti",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 36
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 160
+     }
+    ]
+   },
+   {
+    "n": "invito",
+    "e": "Invito in fondo alla pagina",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 36
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "obbligo": true,
+      "max": 140
+     }
+    ]
+   },
+   {
+    "n": "sede",
+    "e": "Dove siamo",
+    "t": "object",
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 30
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": "azienda",
+  "e": "Recapiti e orari",
+  "campi": [
+   {
+    "n": "nome",
+    "e": "Nome dell’azienda",
+    "t": "string",
+    "obbligo": true,
+    "max": 60
+   },
+   {
+    "n": "nome_breve",
+    "e": "Nome breve, accanto al logo",
+    "t": "string",
+    "obbligo": true,
+    "max": 20
+   },
+   {
+    "n": "logo",
+    "e": "Logo dell’azienda",
+    "t": "image",
+    "obbligo": true,
+    "aiuto": "Meglio SVG o PNG con sfondo trasparente.",
+    "cartella": "loghi"
+   },
+   {
+    "n": "telefono",
+    "e": "Telefono",
+    "t": "string",
+    "obbligo": true,
+    "aiuto": "Solo numeri e spazi, senza +39.",
+    "max": 20
+   },
+   {
+    "n": "email",
+    "e": "Email",
+    "t": "string",
+    "obbligo": true,
+    "max": 80
+   },
+   {
+    "n": "via",
+    "e": "Via e numero",
+    "t": "string",
+    "obbligo": true,
+    "max": 60
+   },
+   {
+    "n": "cap",
+    "e": "CAP",
+    "t": "string",
+    "obbligo": true,
+    "max": 5
+   },
+   {
+    "n": "comune",
+    "e": "Comune",
+    "t": "string",
+    "obbligo": true,
+    "max": 40
+   },
+   {
+    "n": "provincia",
+    "e": "Provincia",
+    "t": "string",
+    "obbligo": true,
+    "max": 2
+   },
+   {
+    "n": "giorni",
+    "e": "Giorni di apertura",
+    "t": "select",
+    "obbligo": true,
+    "scelte": [
+     {
+      "value": "Da lunedì a venerdì",
+      "label": "Da lunedì a venerdì"
+     },
+     {
+      "value": "Da lunedì a sabato",
+      "label": "Da lunedì a sabato"
+     },
+     {
+      "value": "Tutti i giorni",
+      "label": "Tutti i giorni"
+     }
+    ]
+   },
+   {
+    "n": "mattina",
+    "e": "Orario",
+    "t": "string",
+    "obbligo": true,
+    "aiuto": "Per esempio: 8:00-12:00",
+    "max": 11
+   },
+   {
+    "n": "pomeriggio",
+    "e": "Secondo orario",
+    "t": "string",
+    "aiuto": "Facoltativo.",
+    "max": 11
+   },
+   {
+    "n": "partita_iva",
+    "e": "Partita IVA",
+    "t": "string",
+    "obbligo": true,
+    "max": 11
+   },
+   {
+    "n": "anno",
+    "e": "Anno di fondazione",
+    "t": "number",
+    "obbligo": true,
+    "aiuto": "Lo legge Google. Il titolo «Un’impresa di famiglia dal…» si cambia in «L’azienda».",
+    "tra": [
+     1900,
+     2100
+    ]
+   },
+   {
+    "n": "frase_finale",
+    "e": "Frase in fondo al sito",
+    "t": "string",
+    "obbligo": true,
+    "max": 40
+   }
+  ]
+ },
+ {
+  "n": "google",
+  "e": "Testi per Google",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Titolo nei risultati",
+    "t": "string",
+    "obbligo": true,
+    "aiuto": "Google di solito ne mostra circa 60 caratteri.",
+    "max": 100
+   },
+   {
+    "n": "descrizione",
+    "e": "Descrizione nei risultati",
+    "t": "text",
+    "obbligo": true,
+    "max": 230
+   },
+   {
+    "n": "descrizione_social",
+    "e": "Descrizione quando si condivide il link",
+    "t": "text",
+    "obbligo": true,
+    "max": 200
+   }
+  ]
+ },
+ {
+  "n": "progetti",
+  "e": "Progetti",
+  "campi": [
+   {
+    "n": "titolo",
+    "e": "Nome del progetto",
+    "t": "string",
+    "obbligo": true,
+    "max": 60
+   },
+   {
+    "n": "luogo",
+    "e": "Comune",
+    "t": "string",
+    "obbligo": true,
+    "aiuto": "Per esempio: Desenzano del Garda (BS). Aiuta a farsi trovare in zona.",
+    "max": 50
+   },
+   {
+    "n": "anno",
+    "e": "Anno",
+    "t": "string",
+    "max": 20
+   },
+   {
+    "n": "visibile",
+    "e": "Visibile sul sito",
+    "t": "boolean"
+   },
+   {
+    "n": "posizione",
+    "e": "Posizione",
+    "t": "number",
+    "obbligo": true,
+    "aiuto": "1 = progetto principale, quello che si apre da «Progetti». Gli altri compaiono sotto, in ordine.",
+    "tra": [
+     1,
+     99
+    ]
+   },
+   {
+    "n": "presentazione",
+    "e": "Presentazione",
+    "t": "text",
+    "obbligo": true,
+    "aiuto": "Una o due frasi, sotto il nome.",
+    "max": 180
+   },
+   {
+    "n": "foto",
+    "e": "Foto",
+    "t": "object",
+    "obbligo": true,
+    "aiuto": "La prima è quella principale. Usate solo foto vostre o di cui avete il permesso.",
+    "lista": {
+     "min": 1,
+     "max": 8
+    },
+    "campi": [
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "obbligo": true,
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "didascalia",
+      "e": "Didascalia",
+      "t": "string",
+      "max": 60
+     },
+     {
+      "n": "orizzontale",
+      "e": "Punto da tenere in vista, orizzontale",
+      "t": "number",
+      "aiuto": "0 = sinistra, 50 = centro, 100 = destra. Serve quando la foto viene tagliata ai lati.",
+      "tra": [
+       0,
+       100
+      ]
+     },
+     {
+      "n": "verticale",
+      "e": "Punto da tenere in vista, verticale",
+      "t": "number",
+      "aiuto": "0 = alto, 50 = centro, 100 = basso.",
+      "tra": [
+       0,
+       100
+      ]
+     }
+    ]
+   },
+   {
+    "n": "intro_titolo",
+    "e": "Titolo dell’introduzione",
+    "t": "string",
+    "max": 60
+   },
+   {
+    "n": "intro_testo",
+    "e": "Introduzione",
+    "t": "text",
+    "max": 600
+   },
+   {
+    "n": "capitoli",
+    "e": "Capitoli",
+    "t": "object",
+    "aiuto": "Facoltativi: il problema, la soluzione, le fasi del lavoro.",
+    "lista": {
+     "min": 0,
+     "max": 6
+    },
+    "campi": [
+     {
+      "n": "titolo",
+      "e": "Titolo",
+      "t": "string",
+      "obbligo": true,
+      "max": 45
+     },
+     {
+      "n": "testo",
+      "e": "Testo",
+      "t": "text",
+      "aiuto": "Lasciate una riga vuota per andare a un nuovo paragrafo.",
+      "max": 900
+     },
+     {
+      "n": "foto",
+      "e": "Foto",
+      "t": "image",
+      "aiuto": "JPG, PNG o WebP. Meglio orizzontale e larga almeno 2000 pixel: il sito la rimpicciolisce da solo.",
+      "cartella": "foto"
+     },
+     {
+      "n": "descrizione",
+      "e": "Descrizione della foto",
+      "t": "string",
+      "aiuto": "Che cosa si vede. La leggono Google e chi non può vedere l’immagine.",
+      "max": 140
+     },
+     {
+      "n": "didascalia",
+      "e": "Didascalia",
+      "t": "string",
+      "max": 70
+     },
+     {
+      "n": "dati",
+      "e": "Dati",
+      "t": "object",
+      "lista": {
+       "min": 0,
+       "max": 4
+      },
+      "campi": [
+       {
+        "n": "voce",
+        "e": "Dato",
+        "t": "string",
+        "obbligo": true,
+        "aiuto": "Per esempio: 1.200 m², 2025, Impresa edile",
+        "max": 22
+       },
+       {
+        "n": "valore",
+        "e": "Spiegazione",
+        "t": "string",
+        "obbligo": true,
+        "max": 70
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": "crediti",
+    "e": "Autori delle foto",
+    "t": "text",
+    "aiuto": "Facoltativo. Per un collegamento: [nome](https://indirizzo)",
+    "max": 1600
+   }
+  ],
+  "raccolta": true
+ }
+]

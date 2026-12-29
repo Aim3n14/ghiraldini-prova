@@ -94,8 +94,11 @@ async function via() {
   avvisa(q.errori);
   await new Promise((f, no) => { const j = document.createElement('script'); j.src = BRIDGE; j.onload = f; j.onerror = no; document.head.append(j); });
   const ponte = new window.StoryblokBridge(LOCALE ? { customParent: location.origin } : {});
-  penna = scrittura({ ponte: { sendDataToEditor: m => window.parent.postMessage(m, LOCALE ? location.origin : 'https://app.storyblok.com') }, campi: campiDa(await prendi('costruttore/storyblok/componenti.json', 'json')), rimetti, chiuso: () => { if (attesa) { attesa = false; timer = setTimeout(() => riparti(true), 500); } } });
-  ponte.on('input', e => { if (e?.story) { penna.arrivata(e.story); aggiorna(e.story); } }); ponte.on(['change', 'published', 'unpublished'], e => { if (!e?.slugChanged) riparti(false); });
+  /* scrivere direttamente sul sito: si accende da sola quando Storyblok comunica i campi modificabili (funzione annunciata per il 5 gennaio 2027); fino ad allora il clic apre la scheda a destra */
+  const campi = prendi('costruttore/storyblok/componenti.json', 'json').then(campiDa); let accesa = false;
+  const accendi = async e => { if (accesa || !e?.fieldSchemas || !Object.keys(e.fieldSchemas).length) return; accesa = true; penna = scrittura({ ponte: { sendDataToEditor: m => window.parent.postMessage(m, LOCALE ? location.origin : 'https://app.storyblok.com') }, campi: await campi, rimetti, chiuso: () => { if (attesa) { attesa = false; timer = setTimeout(() => riparti(true), 500); } } }); };
+  ponte.on(['enterEditmode', 'fieldSchemasUpdated'], accendi);
+  ponte.on('input', e => { if (e?.story) { penna?.arrivata(e.story); aggiorna(e.story); } }); ponte.on(['change', 'published', 'unpublished'], e => { if (!e?.slugChanged) riparti(false); });
   window.__anteprima = { aggiorna, storie: () => STORIE, errori: () => disegna().errori, attuale }; document.documentElement.dataset.anteprima = 'pronta';
 }
 via().catch(e => { const p = document.getElementById('stato'); if (p) p.textContent = 'Anteprima non disponibile: ' + e.message; console.error(e); });

@@ -31,6 +31,7 @@ export function scrittura({ ponte, campi, rimetti, chiuso }) {
   for (const t of ['keydown', 'keyup', 'keypress']) window.addEventListener(t, e => { if (fuori(e)) return; e.stopImmediatePropagation(); if (t === 'keyup' && e.key === ' ') e.preventDefault(); if (t !== 'keydown') return;
     if (e.key === ' ' && ora.e.closest('button,summary')) { e.preventDefault(); document.execCommand('insertText', false, ' '); }
     if (e.key === 'Escape') { const v = ora.prima; if (leggi(ora.e) !== v) { ora.e.textContent = v; invia(); } fine(); } else if (e.key === 'Tab' || (e.key === 'Enter' && !e.isComposing && ora.k.t === 'text')) { e.preventDefault(); fine(); } }, true);
+  document.addEventListener('dblclick', e => { if (ora && !fuori(e)) e.stopPropagation(); }, true); /* niente secondo riquadro sopra il nostro */
   document.addEventListener('focusout', e => { if (!fuori(e) && !ora.e.contains(e.relatedTarget)) setTimeout(() => { if (ora && document.activeElement !== ora.e && document.hasFocus()) fine(); }, 0); });
   addEventListener('scroll', () => { fb.hidden = true; }, { passive: true, capture: true }); addEventListener('blur', () => { if (timer) invia(); });
   return { attivo: () => ora?.e || null, arrivata(storia) { if (accettata || !ora && !spia) return; clearTimeout(spia); spia = 0; accettata = true; } };

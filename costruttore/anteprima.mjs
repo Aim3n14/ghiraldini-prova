@@ -1,6 +1,6 @@
 /* Anteprima dentro l'editor di Storyblok: mostra la bozza con il sito vero e la aggiorna mentre si scrive.
    Si apre da editor.html, che riceve la chiave di sola lettura dall'indirizzo impostato nello spazio. I visitatori non passano mai di qui. */
-import { controlla, daStoryblok, pagine } from './pagine.mjs';
+const { controlla, daStoryblok, pagine } = await import('./pagine.mjs' + new URL(import.meta.url).search); /* stessa versione dell'anteprima, mai una vecchia in memoria */
 const INDIRIZZO = location.href, Q = new URLSearchParams(location.search), CHIAVE = 'bozza-ghiraldini', RADICE = new URL('../', import.meta.url).href;
 const memoria = JSON.parse(sessionStorage.getItem(CHIAVE) || 'null'); sessionStorage.removeItem(CHIAVE);
 const LOCALE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname), DENTRO = /^https:\/\/app\.storyblok\.com/.test(location.ancestorOrigins?.[0] || document.referrer);
@@ -81,7 +81,7 @@ async function via() {
   const ripresa = memoria && memoria.storia === qui.id ? memoria : null; if (ripresa?.bozza) STORIE = STORIE.map(s => s.id === qui.id ? { ...s, ...ripresa.bozza } : s);
   const q = disegna(); vecchia = leggi(q.html); numera(vecchia.body); const d = vecchia.cloneNode(true);
   const b = d.createElement('base'); b.href = q.f.startsWith('progetti/') ? RADICE + 'progetti/' : RADICE; d.head.prepend(b);
-  const s = d.createElement('style'); s.textContent = '.storyblok__outline *{cursor:pointer}.casi .on figure{pointer-events:auto}.quadri figure:not(.on),.giostra figure:not(.on),.mantova .fissa:not(.dice)>.dopo{pointer-events:none}'; d.head.append(s);
+  const s = d.createElement('style'); s.textContent = '.storyblok__outline *{cursor:pointer}.casi .on figure{pointer-events:auto}@media(min-width:761px){#passi li:not(.ora){pointer-events:none}}.quadri figure:not(.on),.giostra figure:not(.on),.mantova .fissa:not(.dice)>.dopo{pointer-events:none}'; d.head.append(s);
   document.open(); document.write('<!doctype html>' + d.documentElement.outerHTML); document.close();
   await new Promise(f => document.readyState === 'complete' ? f() : addEventListener('load', f, { once: true }));
   const quale = ripresa ? ripresa.hash : q.progetto ? '#progetti' : '';

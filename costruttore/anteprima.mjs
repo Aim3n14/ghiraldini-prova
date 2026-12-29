@@ -81,7 +81,7 @@ async function via() {
   const ripresa = memoria && memoria.storia === qui.id ? memoria : null; if (ripresa?.bozza) STORIE = STORIE.map(s => s.id === qui.id ? { ...s, ...ripresa.bozza } : s);
   const q = disegna(); vecchia = leggi(q.html); numera(vecchia.body); const d = vecchia.cloneNode(true);
   const b = d.createElement('base'); b.href = q.f.startsWith('progetti/') ? RADICE + 'progetti/' : RADICE; d.head.prepend(b);
-  const s = d.createElement('style'); s.textContent = '.storyblok__outline *{cursor:pointer}'; d.head.append(s);
+  const s = d.createElement('style'); s.textContent = '.storyblok__outline *{cursor:pointer}.casi .on figure{pointer-events:auto}.quadri figure:not(.on),.giostra figure:not(.on),.mantova .fissa:not(.dice)>.dopo{pointer-events:none}'; d.head.append(s);
   document.open(); document.write('<!doctype html>' + d.documentElement.outerHTML); document.close();
   await new Promise(f => document.readyState === 'complete' ? f() : addEventListener('load', f, { once: true }));
   const quale = ripresa ? ripresa.hash : q.progetto ? '#progetti' : '';

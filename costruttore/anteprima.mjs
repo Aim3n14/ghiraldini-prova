@@ -1,13 +1,14 @@
 /* Anteprima dentro l'editor di Storyblok: mostra la bozza con il sito vero e la aggiorna mentre si scrive.
    Si apre da editor.html, che riceve la chiave di sola lettura dall'indirizzo impostato nello spazio. I visitatori non passano mai di qui. */
 const { controlla, daStoryblok, pagine } = await import('./pagine.mjs' + new URL(import.meta.url).search); /* stessa versione dell'anteprima, mai una vecchia in memoria */
+const { scrittura } = await import('./scrivi.mjs' + new URL(import.meta.url).search);
 const INDIRIZZO = location.href, Q = new URLSearchParams(location.search), CHIAVE = 'bozza-ghiraldini', RADICE = new URL('../', import.meta.url).href;
 const memoria = JSON.parse(sessionStorage.getItem(CHIAVE) || 'null'); sessionStorage.removeItem(CHIAVE);
 const LOCALE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname), DENTRO = /^https:\/\/app\.storyblok\.com/.test(location.ancestorOrigins?.[0] || document.referrer);
 const API = LOCALE && Q.get('api') || 'https://api.storyblok.com', BRIDGE = 'https://app.storyblok.com/f/storyblok-v2-latest.js';
 const prendi = async (f, come = 'text') => { const x = await fetch(new URL(f, RADICE), { cache: 'no-store' }); if (!x.ok) throw Error(f + ' ' + x.status); return x[come](); };
 const dorme = ms => new Promise(f => setTimeout(f, ms));
-let STORIE, REG, ORIG, BASE, MIS, vecchia, attuale, timer = 0;
+let STORIE, REG, ORIG, BASE, MIS, vecchia, attuale, timer = 0, penna = null, attesa = false;
 
 const foto = v => { const s = v.src || v; if (!/^https:/.test(s)) return { g: s, w: (MIS[s] || [1600])[0], m: 'foto-piccole/' + s.split('/').pop() }; if (/\.svg$/i.test(s)) return { g: s, w: 1600, m: s };
   const W = v.misura?.[0] || 1600, w = Math.min(2800, W); return { g: `${s}/m/${w}x0/filters:quality(82):format(webp)`, w, m: `${s}/m/${Math.min(1280, W)}x0/filters:quality(78):format(webp)` }; };
@@ -39,7 +40,7 @@ function confronta(v, n, esiti) { /* false: è cambiata la struttura, la pagina 
 }
 function applica(esiti) { let primo = null;
   for (const [v, che, x, y] of esiti) { if (!v.hasAttribute('data-n')) continue;
-    for (const e of vivi(v.dataset.n)) { if (e.isContentEditable) continue; primo ||= e;
+    for (const e of vivi(v.dataset.n)) { const w = penna?.attivo(); if (w && (e.contains(w) || w.contains(e)) && che !== 'attr') continue; primo ||= e;
       if (che === 'attr') y === null ? e.removeAttribute(x) : e.setAttribute(x, y);
       else if (che === 'testo') { if (e.textContent !== x) e.textContent = x; }
       else if (che === 'dentro') e.innerHTML = x.innerHTML;
@@ -65,9 +66,11 @@ function aggiorna(storia) {
   let q; try { q = disegna(); } catch (e) { return avvisa(['L’anteprima non si aggiorna: ' + e.message]); }
   avvisa(q.errori); if (q.errori.some(x => /Fasi|Passi/.test(x) && /elementi|restare/.test(x))) return;
   const nuova = leggi(q.html), esiti = []; clearTimeout(timer);
-  if (!confronta(vecchia.body, nuova.body, esiti)) { timer = setTimeout(() => riparti(true), 350); return; }
+  if (!confronta(vecchia.body, nuova.body, esiti)) { if (penna?.attivo()) attesa = true; else timer = setTimeout(() => riparti(true), 350); return; }
   const testa = nuova.querySelector('title').textContent; if (document.title && testa !== vecchia.querySelector('title').textContent) document.title = testa;
-  vecchia = nuova; if (!esiti.length) return; const e = applica(esiti); if (e && !document.querySelector('[contenteditable=true]')) mostra(e); }
+  vecchia = nuova; if (!esiti.length) return; const e = applica(esiti); if (e && !penna?.attivo()) mostra(e); }
+function rimetti(e) { const v = vecchia.querySelector(`[data-n="${e.dataset.n}"]`); if (v) for (const x of vivi(e.dataset.n)) x.innerHTML = v.innerHTML; } /* finito di scrivere: il testo torna com'è composto sul sito */
+const campiDa = C => Object.fromEntries(C.map(c => [c.name, Object.fromEntries(Object.entries(c.schema).map(([k, v]) => [k, { t: v.type, nome: v.display_name, max: v.max_length, obbligo: v.required }]))]));
 
 async function via() {
   if (!LOCALE && !DENTRO) throw Error('si apre soltanto dall’editor di Storyblok');
@@ -90,8 +93,9 @@ async function via() {
   document.addEventListener('click', e => { const l = e.target.closest('a[href]'); if (l && !l.getAttribute('href').startsWith('#')) e.preventDefault(); }, true);
   avvisa(q.errori);
   await new Promise((f, no) => { const j = document.createElement('script'); j.src = BRIDGE; j.onload = f; j.onerror = no; document.head.append(j); });
-  const ponte = new window.StoryblokBridge();
-  ponte.on('input', e => { if (e?.story) aggiorna(e.story); }); ponte.on(['change', 'published', 'unpublished'], e => { if (!e?.slugChanged) riparti(false); });
+  const ponte = new window.StoryblokBridge(LOCALE ? { customParent: location.origin } : {});
+  penna = scrittura({ ponte: { sendDataToEditor: m => window.parent.postMessage(m, LOCALE ? location.origin : 'https://app.storyblok.com') }, campi: campiDa(await prendi('costruttore/storyblok/componenti.json', 'json')), rimetti, chiuso: () => { if (attesa) { attesa = false; timer = setTimeout(() => riparti(true), 500); } } });
+  ponte.on('input', e => { if (e?.story) { penna.arrivata(e.story); aggiorna(e.story); } }); ponte.on(['change', 'published', 'unpublished'], e => { if (!e?.slugChanged) riparti(false); });
   window.__anteprima = { aggiorna, storie: () => STORIE, errori: () => disegna().errori, attuale }; document.documentElement.dataset.anteprima = 'pronta';
 }
 via().catch(e => { const p = document.getElementById('stato'); if (p) p.textContent = 'Anteprima non disponibile: ' + e.message; console.error(e); });

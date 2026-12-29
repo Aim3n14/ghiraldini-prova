@@ -5,7 +5,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 const QUI = path.dirname(fileURLToPath(import.meta.url)), SITO = path.resolve(QUI, '../..'), [spazio, copia] = process.argv.slice(2), MAPI = process.env.MAPI || 'https://mapi.storyblok.com';
 const CHIAVE = fs.readFileSync(process.env.FILE_CHIAVE || path.join(os.homedir(), '.ghiraldini-storyblok'), 'utf8').trim(); if (!/^[\w-]{20,}$/.test(CHIAVE)) { console.error('La chiave salvata non sembra una chiave di Storyblok'); process.exit(2); }
 const json = f => JSON.parse(fs.readFileSync(path.join(SITO, f), 'utf8')), dorme = ms => new Promise(f => setTimeout(f, ms)); let ultima = 0;
-async function api(metodo, dove, corpo) { for (let k = 0; ; k++) { const w = 340 - (Date.now() - ultima); if (w > 0) await dorme(w); ultima = Date.now();
+async function api(metodo, dove, corpo) { for (let k = 0; ; k++) { const w = 180 - (Date.now() - ultima); if (w > 0) await dorme(w); ultima = Date.now();
   const r = await fetch(`${MAPI}/v1/spaces/${spazio}${dove}`, { method: metodo, headers: { Authorization: CHIAVE, 'Content-Type': 'application/json' }, body: corpo && JSON.stringify(corpo) });
   if (r.status === 429 && k < 6) { await dorme(1200 * (k + 1)); continue; } const t = await r.text(); if (!r.ok) throw Error(`${metodo} ${dove}: ${r.status} ${t.slice(0, 300)}`); try { return JSON.parse(t); } catch { return {}; } } }
 const S = (await api('GET', '')).space; if (S.name !== 'Ghiraldini') { console.error(`Mi fermo: lo spazio ${spazio} si chiama «${S.name}», non Ghiraldini`); process.exit(2); }
@@ -28,4 +28,4 @@ const storie = (await api('GET', '/stories?per_page=100')).stories; let dir = st
 for (const s of ST) { const piena = (s.cartella ? s.cartella + '/' : '') + s.slug, c = storie.find(x => x.full_slug === piena) || (s.slug === 'sito' && storie.find(x => x.full_slug === 'home')), corpo = { story: { name: s.name, slug: s.slug, content: metti(s.content), ...(s.cartella ? { parent_id: dir.id } : {}) }, publish: 1 };
   if (c && c.full_slug === piena && !process.argv.includes('--riscrivi')) { console.log('già presente, non tocco:', s.name); continue; } c ? await api('PUT', `/stories/${c.id}`, { ...corpo, force_update: 1 }) : await api('POST', '/stories', corpo); console.log('contenuto:', s.name); }
 /* anteprima: la chiave di sola lettura delle bozze resta nelle impostazioni dello spazio */
-if (copia) { const k = (await api('GET', '/api_keys')).api_keys.find(x => x.access === 'private')?.token || S.first_token; await api('PUT', '', { space: { domain: `${copia.replace(/\/$/, '')}/editor.html?token=${k}&storia=` } }); console.log('anteprima collegata a', copia); }
+if (copia) { const k = S.first_token; if (!k) throw Error('lo spazio non riporta la chiave di sola lettura: va messa a mano in Settings > Visual Editor'); await api('PUT', '', { space: { domain: `${copia.replace(/\/$/, '')}/editor.html?token=${k}&storia=` } }); console.log('anteprima collegata a', copia); }
